@@ -1,0 +1,13 @@
+:root {
+  --paper: #f4ead9;
+  --ink: #3d2e1f;
+  --terracotta: #b86b56;
+  --tape: rgba(232, 201, 122, 0.55);
+  --font-display: "DM Serif Display", Georgia, serif;
+  --font-body: "Lora", Georgia, serif;
+  --s-4: 16px;
+  --s-8: 32px;
+  --r-pill: 999px;
+  --container: 1240px;
+}
+body { background: var(--paper); }
